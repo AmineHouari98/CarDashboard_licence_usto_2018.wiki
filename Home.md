@@ -26,6 +26,7 @@ For windows
 2- start the application if you don't have any input change the COM port in the handler.cpp file
 
 For Android
+
 1- start the app
 2- go in the settings and click on "connect bluetooth"
 
