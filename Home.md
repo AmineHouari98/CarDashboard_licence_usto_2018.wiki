@@ -1,4 +1,4 @@
-# easyORM
+# CarDashboard
 
 car dashboard is a crossplatform application ( android / ios / windows / linux / max ) that monitor current data recieved from OBD2 ( ELM327 ) in real time 
 
